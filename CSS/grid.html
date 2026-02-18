@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #gridcontainer{
+            background-color: lightpink;
+            padding: 10px;
+            display: grid;
+            gap: 10px;
+            grid-template-columns: 300px 200px 200px 300px  ;
+            grid-template-rows: 200px 100px;
+            /* column-gap: 20px;
+            row-gap: 5px; */
+        }
+        .item{
+            /* height: 200px;
+            width: 300px; */
+            color: white;
+            text-align: center;
+        }
+        .item1{
+            /* grid-column-start: 1;
+            grid-column-end: 3; */
+            grid-column: 1 /span 3;
+            background-color: darkblue;
+        }
+        .item2{
+            background-color: darkgoldenrod;
+        }
+        .item3{
+            background-color: darkgreen;
+        }
+        .item4{
+            background-color: darkmagenta;
+        }
+        .item5{
+            background-color: red;
+            /* grid-column-start: 2;
+            grid-column-end: 5; */
+            /* grid-column: 2 /span 5; */
+        }
+        .item6{
+            background-color: darkcyan;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div id="gridcontainer">
+        <div class="item item1">
+            <h1>item1</h1>
+
+        </div>
+        <div class="item item2">
+            <h1>item2</h1>
+
+        </div>
+        <div class="item item3">
+            <h1>item3</h1>
+        </div>
+        <div class="item item4">
+            <h1>item4</h1>
+        </div>
+        <div class="item item5">
+            <h1>item5</h1>
+        </div>
+        <div class="item item6">
+            <h1>item6</h1>
+        </div>
+  
+
+
+
+    </div>
+    
+    
+</body>
+</html>
